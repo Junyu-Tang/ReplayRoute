@@ -6,6 +6,8 @@
 尚不支持北美洲(NA)、欧洲(EU)、亚洲(ASIA)、韩服(KR)等其他服务器。
 
 ## [📥 点击下载守望先锋回放修复助手 v0.1.3-beta](https://github.com/Junyu-Tang/ReplayRoute/releases/download/v0.1.3-beta/OverwatchReplayFix-v0.1.3-beta.exe)
+![Total Downloads](https://img.shields.io/github/downloads/Junyu-Tang/ReplayRoute/total?style=flat-square&label=Downloads&color=brightgreen)
+
 
 ## 🔧 修复原理
 
