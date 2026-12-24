@@ -93,7 +93,7 @@
 <summary>查看 守望先锋回放修复助手.exe 的 SHA-256 校验值</summary>
 
 ```text
-0c7b474ef1f1db58892485e7046269f69d7019ccab508acc705e792cc702a6c2
+8dedac44a15670cd748cd0c6cc946be7ddcdf73c7e8040f03e194252ad50f7fe
 ```
 
 </details>
